@@ -34,13 +34,13 @@ ggplot() +
     colour = "white"
   ) +
   scale_fill_manual(
-    name = "Nombre de visites",
+    name = "Nombre de\nvisites",
     values = c(
       "0"   = "grey",
-      "1"   = "#35B779",
-      "2"   = "#26828E",
-      "3"   = "#3E4989",
-      "> 3" = "#440154"
+      "1"   = "#dadaeb",
+      "2"   = "#9e9ac8",
+      "3"   = "#6a51a3",  
+      "> 3" = "#3f007d"
     ),
     breaks = c("0","1", "2", "3", "> 3")
   ) +
