@@ -44,6 +44,9 @@ Ce projet repose essentiellement sur le jeu de données mis à disposition sur d
 source("./code.d/graphique_repartition_ministre_president.R")
 ```
 
+Sur la période étudier, 12% des déplacements des premiers ministre à l'étranger se sont effectué en Allemagne. 7% en Belgique, 5,5% au RU, 5,3% en Italie, 4,8% au Canada, 4,8% en Espagne, 3,6% en Suisse, 3,3% en Russie (dont URSS), 2,8% aux USA, 2,6% au Portugal, 2,4% en Chine, 2,4% au Maroc
+
+
 Sur notre jeu de données, on constate que le Premier ministre monopolise les déplacements en France et le Président les déplacements à l'étranger. Notre analyse se concentrera sur deux granularité de temps, les déplacements au niveau annuel ou les déplacements effectués sur les mandats présidentiels.
 
 Sur la période étudiée, les cartes du monde ont beaucoup évolué, et donc les déplacements aussi, entre les mouvements de décolonisation, la fin de la guerre froide et l'explosion du bloc communiste, la dislocation de la Yougoslavie... Se faisant, pour les cartes que nous réaliserons, nos cartes en séparent deux périodes : pré-1991 et post-1991.
@@ -65,7 +68,20 @@ Les premiers pays visités à chaque nouveau mandat permet au président d'expri
 source("./code.d/carte_pays_prioritaire_mandats.R")
 ```
 
-# IV. Le nombre de pays visité pour chaque année (graphique)
+# III. Le nombre de pays visité par année (graphique)
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 10
+#| fig-height: 8
+#| fig-dpi: 450
+#| out-width: 100%
+
+source("./code.d/graphique_visite_par_annee.R")
+```
+
+
+# IV. Le nombre de pays visité pour chaque mandat (graphique)
 
 ```{r}
 #| echo: false
@@ -77,7 +93,32 @@ source("./code.d/carte_pays_prioritaire_mandats.R")
 
 source("./code.d/graphique_nombre_pays_mandats.R")
 ```
+La répartition des déplacements entre le seconde mandat de François Mitterrand et le premier mandat de Jacques Chirac. On observe peut de déplacement aux débuts et fin de mandat, rien de surprenent sur ce point.
 
+On avait constaté que la seconde présidence de François Mitterrand et la première présidence de Jacques Chirac était particulièrement active dans leurs déplacements à l'étranger, en tout cas davantage que leurs prédécesseur.
+
+Sur la graphique ci-dessous, on constate que ces déplacements était globalement bien répartie durant le temps de leur mandat, en excluant l'année de début et de fin de mandat. 
+
+Par lecture des données sur cette période on constate que 129 visites ont été effectué par Jacques Chirac, 115 par François Mitterrand et 111 Lionel Jospin sur un total de 447 soit respectivement 28%, 25% et 24% des déplacement de la période sont répartie entre elles.
+
+Lionel Jospin a été premier ministre sous Jacque Chirac, suite à la dissolution de l'assemblée nationale. Le tier de ses déplacements sont répartie entre l'Allemagne (14%), le Royaume Unis (9%), la Belgique (8%), l'Italie (7%), plus d'autres pays européens, et sont en grande partie lié à la construction Européenne de 1997 à 2001.
+
+Le pic d'activité des déplacements à l'étranger sous Jacques Chirac s'explique en bonne partie par l'activité de Lionel Jospin dans la construction Européenne.
+
+Sous le second mandat Mitterrand, l'Allemagne représente 15% des déplacements totaux, le motif de ces déplacements varie entre déplacement en RDA, relations franco-allemande et la construction européenne. A savoir qu'en novembre 1989, le mur de Berlin à pris fin et la réunification allemande a été effectif le 3 octobre 1990.
+
+Cette prévalence de l'Allemagne dans les déplacement à l'étranger n'était pas aussi importante par rapport au mandat précédent de Mitterrand, l'Allemagne ne représentait que 9% des déplacements.
+
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 10
+#| fig-height: 8
+#| fig-dpi: 450
+#| out-width: 100%
+
+source("./code.d/graphique_visite_par_annee_1988_to_2002.R")
+```
 
 # V.Nombre de fois qu'un pays a été visité en premier par année (graphique)
 

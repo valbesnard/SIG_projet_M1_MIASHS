@@ -24,7 +24,7 @@ centres_pays <- premiers_deplacements %>%
     .groups = "drop"
   ) %>%
   st_transform(8857) %>%
-  st_point_on_surface() %>%
+  st_centroid(of_largest_polygon = TRUE) %>%
   st_transform(st_crs(monde))
 
 # Afficher la carte
