@@ -5,6 +5,9 @@ top_10_pays_etrangers <- top_10_pays_etrangers[-c(1),]
 deplacements_top10 <- deplacements %>% 
   filter(pays %in% top_10_pays_etrangers$pays)
 
+# Ordre des pays d'après le classement (le plus visité en haut du graphique)
+deplacements_top10 <- deplacements_top10 %>%
+  mutate(pays = factor(pays, levels = rev(top_10_pays_etrangers$pays)))
 
 # 4. Stripplot : un point par visite
 
