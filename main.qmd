@@ -1,9 +1,6 @@
 ---
 title: "Analyse des relations internationales de la France à travers les déplacements à l'étranger par le président et le premier ministre"
 author: "Alec De Bonet d'Oleon, Valentin BESNARD"
-format:
-  pdf:
-    documentclass: format
 knitr:
   opts_chunk:
     message: false
@@ -15,6 +12,18 @@ knitr:
     out-width: "50%"
     fig-align: "center"
 ---
+
+I. Présentation global du document (Valentin)
+II. Une répartition des déplacements à l'international entre le premier ministre et le président de la république (Valentin)
+III. Des continents privilégié par la France 
+  1. Concentration sur l'Europe pour la construction européenne (Alec)
+  2. Un intérêt pour l'Amérique du Nord (Alec)
+(Relations transatlantique, guerre froide, union européenne)
+IV. 
+  1. Une intérêt progressif pour l'Asie de l'Est (Valentin)
+  2. Afrique, Amérique centrale et du sud, Océanie, des zones géographiques délaissés (Alec)
+V. Conclusion ()
+
 
 ```{r}
 #| label: setup
