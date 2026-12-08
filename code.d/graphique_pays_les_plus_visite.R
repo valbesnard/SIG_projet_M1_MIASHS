@@ -1,3 +1,11 @@
+#DF nb_visite_par_pays
+nb_visite_par_pays <- deplacements_sf %>% 
+  group_by(pays, code_pays) %>% 
+  summarise(nombre_de_visite = n(),
+            geometry = first(geometry),
+            .groups = "drop") %>% 
+  arrange(desc(nombre_de_visite))
+
 # Création du dataframe top 10
 top_10_pays_etrangers <- nb_visite_par_pays %>% slice_head(n=11)
 top_10_pays_etrangers <- top_10_pays_etrangers[-c(1),]
