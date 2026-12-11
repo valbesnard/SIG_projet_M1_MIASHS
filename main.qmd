@@ -1,6 +1,8 @@
 ---
 title: "Analyse des relations internationales de la France à travers les déplacements à l'étranger par le président et le premier ministre"
 author: "Alec De Bonet d'Oleon, Valentin BESNARD"
+format: pdf
+lang: fr
 knitr:
   opts_chunk:
     message: false
@@ -11,9 +13,102 @@ knitr:
     fig-width: 10
     out-width: "50%"
     fig-align: "center"
+bibliography: references.bib
+cite-method: biblatex
 ---
 
-I. Présentation global du document (Valentin)
+```{r}
+#| label: setup
+#| echo: false
+#| show: false
+
+source("./code.d/import_packages.R")
+source("./code.d/préparation_données.R")
+```
+
+# I. Introduction
+
+Nous analyserons, dans ce document, quelques grands axes des relations internationales de la France à travers les déplacements à l'étranger des présidents et premiers ministres sous la Vème République de 1959 à 2017.
+
+Ce projet s'inscrit dans le cadre du module de "Spatial Statistics" réalisé en première année de Master MIASHS à l'université Lyon 2 afin de montrer notre capacité à mettre en application les enseignants du module sur les packages R "simple features" et/ou "terra".
+
+Pour la réalisation de ce travail, nous avons exploité les données recensant les déplacements des présidents et premiers ministres depuis 1945 [@dataGouvDeplacements]. Les analyses se basent sur les informations extraites du jeu de données et les connaissances des auteurs sur le sujet, accompagnées de redirection vers les pages Wikipédia adéquates.
+
+Concernant notre jeu de données, nous avions au départ 2740 lignes puisqu'il contient à la fois les déplacements en France à l'internationale. Après exclusion des déplacements au niveau nationale, nous atteignons les 1257 lignes pour les déplacements entre 1945 et 2018. Pour la période 1959 à 2017, nous avons un registre de 1092 déplacements.
+
+Dans la construction de nos analyses temporelles, nous avons fait le choix de nous concentrer sur des analyses pré-1991 et post-1991. Nous faisons le choix de définir une date pivot puisque sur la période 1959 à 2017, les cartes et rapports mondiaux ont beaucoup évolué. Nous faisons le choix de cette année pivot parce qu'elle représente la fin de la guerre froide avec la dislocation de l'URSS. Mais aussi car d'autres évènements qui nous semblaient importants se déroulent : la chute du mur de Berlin en novembre 1989 et la réunification allemande en octobre 1990; la demande d'adhésion de la Chine au General Agreement on Tariffs and Trade (GATT) dans les années 80 et 90; la dislocation de la Yougoslavie en juin 1991...
+
+# II. Quel fonction prédomine dans les déplacements à l'étranger ?
+
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 10
+#| fig-height: 8
+#| fig-dpi: 450
+#| out-width: 75%
+
+source("./code.d/graphique_repart_dep_inter_minist_pres.R")
+```
+On constate qu'en nombre de déplacements à l'étranger, le président de la République représente davantage la France à l'internationale. Ce constat ne surprend pas tant que ça puisque la gestion des affaires étrangères est souvent déléguée au président de la République ; pour autant, presque 38% des déplacements à l'internationale sont réalisés par le Premier ministre.
+
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 10
+#| fig-height: 8
+#| fig-dpi: 450
+#| out-width: 75%
+
+source("./code.d/graphique_top_pm.R")
+```
+
+Parmi les 5 pays les plus visités par le Premier ministre, on constate une large prédominance des pays européens (soit 30,4% au global) et plus spécifiquement quatre membres de la Communauté européenne du charbon et de l'acier (future Union Européenne) [@wikipediaCECA], dont trois des membres fondateurs. Par ailleurs, la Belgique héberge une partie des institutions européennes et depuis tes traités de l’Élysée et d’Aix-la-Chapelle 1963, un fort lien diplomatique s'est tissé via des partenariats entre l'Allemagne et la France [@diploCooperationFrancoAllemande].
+
+En conclusion de cette première partie, nous pourrons retenir que le Président de la République réalise la grande majorité des déplacements à l'étranger. Pour autant, le Premier ministre a un poids dans ces relations internationale quand elle concerne plus particulièrement l'Europe.
+
+# III. Des continents privilégiés par la France
+
+## III.A. Concentration sur l'Europe pour la construction européenne
+
+## III.B. Un intérêt pour l'Amérique du Nord
+
+# IV. contrario, des continents bien moins visités
+
+## IV.A. Un intérêt progressif pour l'Asie de l'Est
+
+Sous la Ve République, l'intérêt de la France est différent :
+- Grossi différence entre un échelle sur 34 ans et 27 ans
+- Ouverture de la Chine au commerce mondiale
+https://fr.wikipedia.org/wiki/Zone_%C3%A9conomique_sp%C3%A9ciale_en_Chine
+https://fr.wikipedia.org/wiki/Accord_g%C3%A9n%C3%A9ral_sur_les_tarifs_douaniers_et_le_commerce
+https://fr.wikipedia.org/wiki/Organisation_mondiale_du_commerce
+- Pays qui ont commencer à émerger économiquement dans la région
+https://fr.wikipedia.org/wiki/BRICS%2B
+- (pré-1991) Pour le Japon, un acteur économique majeur dans la région (avant l'explosion de la bulle spéculative de 29 décembre 1989)
+https://fr.wikipedia.org/wiki/%C3%88re_Heisei#%C3%89conomie
+
+
+
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 10
+#| fig-height: 8
+#| fig-dpi: 450
+#| out-width: 75%
+
+source("./code.d/carte_visite_asie.R")
+```
+
+
+
+## IV.B. Afrique, Amérique centrale et du sud, Océanie, des zones géographiques délaissés
+
+
+\printbibliography
+
+
 II. Une répartition des déplacements à l'international entre le premier ministre et le président de la république (Valentin)
 III. Des continents privilégié par la France 
   1. Concentration sur l'Europe pour la construction européenne (Alec)
@@ -25,42 +120,12 @@ IV.
 V. Conclusion ()
 
 
-```{r}
-#| label: setup
-#| echo: false
-#| show: false
-
-source("./code.d/import_packages.R")
-source("./code.d/préparation_données.R")
-```
-
-# I. Présentation générale
-
-Nous analyserons dans ce document les relations internationales de la France à travers les déplacements à l'étranger des présidents et premiers ministres sous la Vème République de 1959 à 2017.
-
-Ce projet s'inscrit dans le cadre du module de "Spatial Statistics" réalisé en première année de Master MIASHS à l'université Lyon 2 afin de montrer notre capacité à mettre en application les enseignants du module sur les packages R "simple features" et "terra".
-
-Ce projet repose essentiellement sur le jeu de données mis à disposition sur data.gouv.fr sur les déplacements des présidents de la République et des premiers ministres depuis 1945.
-
-```{r}
-#| echo: false
-#| output: true
-#| fig-width: 10
-#| fig-height: 8
-#| fig-dpi: 450
-#| out-width: 100%
-
-source("./code.d/graphique_repartition_ministre_president.R")
-```
 
 Sur la période étudier, 12% des déplacements des premiers ministre à l'étranger se sont effectué en Allemagne. 7% en Belgique, 5,5% au RU, 5,3% en Italie, 4,8% au Canada, 4,8% en Espagne, 3,6% en Suisse, 3,3% en Russie (dont URSS), 2,8% aux USA, 2,6% au Portugal, 2,4% en Chine, 2,4% au Maroc
 
 
 Sur notre jeu de données, on constate que le Premier ministre monopolise les déplacements en France et le Président les déplacements à l'étranger. Notre analyse se concentrera sur deux granularité de temps, les déplacements au niveau annuel ou les déplacements effectués sur les mandats présidentiels.
 
-Sur la période étudiée, les cartes du monde ont beaucoup évolué, et donc les déplacements aussi, entre les mouvements de décolonisation, la fin de la guerre froide et l'explosion du bloc communiste, la dislocation de la Yougoslavie... Se faisant, pour les cartes que nous réaliserons, nos cartes en séparent deux périodes : pré-1991 et post-1991.
-
-# II.
 
 # III. Quels sont les relations prioritaires à chaque nouveaux mandats
 
