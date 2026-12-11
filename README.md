@@ -1,4 +1,12 @@
-# SIG_projet_M1_MIASHS
+# Spatial Statistics - Relations internationales de la France de 1959 à 2017
+
+## Présentation
+
+Ce projet de M1 MIASHS en Spatial Statistics propose une analyse des données des déplacements des présidents et premier ministre français sur la période de 1959 à 2017 pour observer les relations internationales de la France.
+
+Pour la réalisation de ce projet, le jeu de donnée suivant a été utilisé : [Déplacements des présidents de la République et des premiers ministres depuis 1945](https://www.data.gouv.fr/datasets/deplacements-des-presidents-de-la-republique-et-des-premiers-ministres-depuis-1945)
+
+Le projet a été réalisé par Valentin BESNARD et Alec DE BONET D’OLEON.
 
 ## Pré-requis
 
