@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Alec De Bonet d’Oleon, Valentin BESNARD">
+
+<title>Analyse des relations internationales de la France à travers les déplacements à l’étranger par le président et le premier ministre</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="main_files/libs/clipboard/clipboard.min.js"></script>
+<script src="main_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="main_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="main_files/libs/quarto-html/popper.min.js"></script>
+<script src="main_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="main_files/libs/quarto-html/anchor.min.js"></script>
+<link href="main_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="main_files/libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="main_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="main_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="main_files/libs/bootstrap/bootstrap-215b371544c282197b31c8aa00ce3677.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Analyse des relations internationales de la France à travers les déplacements à l’étranger par le président et le premier ministre</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Alec De Bonet d’Oleon, Valentin BESNARD </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>I. Présentation global du document (Valentin) II. Une répartition des déplacements à l’international entre le premier ministre et le président de la république (Valentin) III. Des continents privilégié par la France 1. Concentration sur l’Europe pour la construction européenne (Alec) 2. Un intérêt pour l’Amérique du Nord (Alec) (Relations transatlantique, guerre froide, union européenne) IV. 1. Une intérêt progressif pour l’Asie de l’Est (Valentin) 2. Afrique, Amérique centrale et du sud, Océanie, des zones géographiques délaissés (Alec) V. Conclusion ()</p>
+<section id="i.-présentation-générale" class="level1">
+<h1>I. Présentation générale</h1>
+<p>Nous analyserons dans ce document les relations internationales de la France à travers les déplacements à l’étranger des présidents et premiers ministres sous la Vème République de 1959 à 2017.</p>
+<p>Ce projet s’inscrit dans le cadre du module de “Spatial Statistics” réalisé en première année de Master MIASHS à l’université Lyon 2 afin de montrer notre capacité à mettre en application les enseignants du module sur les packages R “simple features” et “terra”.</p>
+<p>Ce projet repose essentiellement sur le jeu de données mis à disposition sur data.gouv.fr sur les déplacements des présidents de la République et des premiers ministres depuis 1945.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-1-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Sur la période étudier, 12% des déplacements des premiers ministre à l’étranger se sont effectué en Allemagne. 7% en Belgique, 5,5% au RU, 5,3% en Italie, 4,8% au Canada, 4,8% en Espagne, 3,6% en Suisse, 3,3% en Russie (dont URSS), 2,8% aux USA, 2,6% au Portugal, 2,4% en Chine, 2,4% au Maroc</p>
+<p>Sur notre jeu de données, on constate que le Premier ministre monopolise les déplacements en France et le Président les déplacements à l’étranger. Notre analyse se concentrera sur deux granularité de temps, les déplacements au niveau annuel ou les déplacements effectués sur les mandats présidentiels.</p>
+<p>Sur la période étudiée, les cartes du monde ont beaucoup évolué, et donc les déplacements aussi, entre les mouvements de décolonisation, la fin de la guerre froide et l’explosion du bloc communiste, la dislocation de la Yougoslavie… Se faisant, pour les cartes que nous réaliserons, nos cartes en séparent deux périodes : pré-1991 et post-1991.</p>
+</section>
+<section id="ii." class="level1">
+<h1>II.</h1>
+</section>
+<section id="iii.-quels-sont-les-relations-prioritaires-à-chaque-nouveaux-mandats" class="level1">
+<h1>III. Quels sont les relations prioritaires à chaque nouveaux mandats</h1>
+<p>Les premiers pays visités à chaque nouveau mandat permet au président d’exprimer ses priorités concernant les relations internationales.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="iii.-le-nombre-de-pays-visité-par-année-graphique" class="level1">
+<h1>III. Le nombre de pays visité par année (graphique)</h1>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="iv.-le-nombre-de-pays-visité-pour-chaque-mandat-graphique" class="level1">
+<h1>IV. Le nombre de pays visité pour chaque mandat (graphique)</h1>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>La répartition des déplacements entre le seconde mandat de François Mitterrand et le premier mandat de Jacques Chirac. On observe peut de déplacement aux débuts et fin de mandat, rien de surprenent sur ce point.</p>
+<p>On avait constaté que la seconde présidence de François Mitterrand et la première présidence de Jacques Chirac était particulièrement active dans leurs déplacements à l’étranger, en tout cas davantage que leurs prédécesseur.</p>
+<p>Sur la graphique ci-dessous, on constate que ces déplacements était globalement bien répartie durant le temps de leur mandat, en excluant l’année de début et de fin de mandat.</p>
+<p>Par lecture des données sur cette période on constate que 129 visites ont été effectué par Jacques Chirac, 115 par François Mitterrand et 111 Lionel Jospin sur un total de 447 soit respectivement 28%, 25% et 24% des déplacement de la période sont répartie entre elles.</p>
+<p>Lionel Jospin a été premier ministre sous Jacque Chirac, suite à la dissolution de l’assemblée nationale. Le tier de ses déplacements sont répartie entre l’Allemagne (14%), le Royaume Unis (9%), la Belgique (8%), l’Italie (7%), plus d’autres pays européens, et sont en grande partie lié à la construction Européenne de 1997 à 2001.</p>
+<p>Le pic d’activité des déplacements à l’étranger sous Jacques Chirac s’explique en bonne partie par l’activité de Lionel Jospin dans la construction Européenne.</p>
+<p>Sous le second mandat Mitterrand, l’Allemagne représente 15% des déplacements totaux, le motif de ces déplacements varie entre déplacement en RDA, relations franco-allemande et la construction européenne. A savoir qu’en novembre 1989, le mur de Berlin à pris fin et la réunification allemande a été effectif le 3 octobre 1990.</p>
+<p>Cette prévalence de l’Allemagne dans les déplacement à l’étranger n’était pas aussi importante par rapport au mandat précédent de Mitterrand, l’Allemagne ne représentait que 9% des déplacements.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="v.nombre-de-fois-quun-pays-a-été-visité-en-premier-par-année-graphique" class="level1">
+<h1>V.Nombre de fois qu’un pays a été visité en premier par année (graphique)</h1>
+<ol type="a">
+<li>pré-91</li>
+</ol>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-6-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<ol start="2" type="a">
+<li>post-91</li>
+</ol>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-7-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="vi---les-pays-les-moins-visités" class="level1">
+<h1>VI - Les pays les moins visités</h1>
+<section id="pré-91" class="level2">
+<h2 class="anchored" data-anchor-id="pré-91">1. Pré 91</h2>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-8-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Pré 91 on observe une concentration sur l’europe</p>
+</section>
+<section id="post-91" class="level2">
+<h2 class="anchored" data-anchor-id="post-91">2. Post 91</h2>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-9-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="vii---répartition-des-visites-sur-les-10-pays-les-plus-visités" class="level1">
+<h1>VII - Répartition des visites sur les 10 pays les plus visités</h1>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-10-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="iii.-des-continents-privilégiés-par-la-france" class="level1">
+<h1>III. Des continents privilégiés par la France</h1>
+<section id="iii.1.-une-concentration-particulière-sur-leurope" class="level2">
+<h2 class="anchored" data-anchor-id="iii.1.-une-concentration-particulière-sur-leurope">III.1. Une concentration particulière sur l’Europe</h2>
+<p>Pendant toute la période observée, la France a rendu beaucoup de visites aux autres pays européens. La quasi totalité des pays européens ont plus de 3 visites sur les deux périodes (pré et post 91) et au minimum une visite (les pays de l’Est européen qui apparaissent en noir doivent être compté comme ayant été visité au moins 3 fois car ils étaient dans l’URSS à l’époque). On remarque aussi que 12 des 22 pays qui ont été choisi au moins une fois dans les 3 premières destinations par mandat sont européens.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-11-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Sur ces pays européens, certains reçoivent particulièrement plus de visites. Dans les 10 pays les plus visités (<span style="color:red">Figure 1t</span>) on retrouve dans l’ordre : L’Allemagne, la Belgique, le Royaume-Uni, l’Italie, la Russie et la Suisse. L’Allemagne a pour particularité d’avoir un rythme soutenu et quasi continu de visites diplomatiques sur l’ensemble de la période avec un diminution qui apparaît seulement à partir de 2008. Elle reste cependant de très loin le pays le plus visité avec 122 visites au total. C’est presque 2 fois plus que son dauphin, la Belgique, avec 68 visites au total. Cela s’explique par l’amitié franco-allemande née à la suite de la seconde guerre mondiale et renforcée à partir de 1963 par le traité de l’Elysée.</p>
+<p>Le Royaume-Uni, l’Italie et la Belgique, pionniers de l’Union européenne, reçoivent naturellement un plus grand nombre de visites au total. On observe un nombre non négligeable de visites en plus pour la Belgique du aux institutions de l’UE qu’elle accueille : la Comission et le Conseil.</p>
+<p>Les relations avec l’Espagne commence elle plus tardivement mais vont être plus intense au début des années 90 et dans les années 2000. On observe une seule visite avant la fin du franquisme (1975) et il faut attendre quelques années avant leur adhésion à l’UE (1986) pour commencer à avoir un rythme de visite plus fréquent.</p>
+<p>Enfin la Suisse est particulière car en dehors de l’UE mais en reste un partenaire particulier et régulier. Elle accueille aussi des instances internationales comme le second siège de l’ONU ou l’OMS. Sa position neutre aux conflits la fait souvent accueillir médiations ou conférences de paix.</p>
+<p>De manière générale, la répartition des visites diplomatiques (<span style="color:red">Figure 1t</span>) nous montre une intensification de la fréquence des visites dans les années 90 et jusqu’à 2007 pour les pays concernés par l’UE à l’époque (Allemagne, Belgique, Royaume-Uni, Italie et Espagne). Cela est lié aux nombreuses évolutions de l’Union Européenne à cette période, une importante quantité de traités et d’intégrations interviennent : Traité de Maastricht (1993), Traité d’Amsterdam (1997), Traité de Nice (2000), naissance de l’euro (1999) et 17 intégrations de pays entre 90 et 2007.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-12-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span style="color:red">Figure 1</span> : Répartition des visites diplomatiques dans les 10 pays les plus visités sur la période (1958 - 2017)</p>
+</section>
+<section id="iii.2.-un-intérêt-pour-les-etats-unis-et-le-canada" class="level2">
+<h2 class="anchored" data-anchor-id="iii.2.-un-intérêt-pour-les-etats-unis-et-le-canada">III.2. Un intérêt pour les Etats-Unis et le Canada</h2>
+<p>La France a assez régulièrement effectué des déplacements diplomatiques aux Etats-Unis et au Canada avec un nombre un peu plus prononcé pour les Etats-Unis.</p>
+<p>On observe sur la <span style="color:red">Figure 1t</span> qu’il y a assez peu de visite avant la fin du mandat de Giscard d’Estaing. Cela s’explique par des relations plus distantes pendant les mandats de De Gaulle et son héritage. Une volonté de rééquilibrer les relations entre la France, la Grande-Bretagne et les Etats-Unis engendre quelques distances diplomatiques. Cependant on observe ensuite un grand nombre de visites à intervalles assez régulier sur tout le reste de la période. Les Etats-Unis sont donc le troisième pays le plus visité par la France. Cela s’explique par une alliance profonde entre les Etats-Unis et le bloc de l’Ouest dans la guerre froide puis avec l’Union Européenne en générale jusqu’en 2017.</p>
+<p>Le Canada est aussi un grand allié de la France, membre de l’OTAN ce qui explique sa présence dans le top 10. En effet, plusieurs déplacements sont expliqués par les G7/G8 mais aussi des sommets sur la Francophonie. Paradoxalement, cette proximité avec le Québec a été aussi une source de refroidissement diplomatique dû au placement politique ambigu avec le mouvement indépendantiste québécois. Le trou des visites entre 1967 et 1979 s’explique par la visite de De Gaulle ou le président Français a dit cette phrase “Vive le Québec libre !” ce qui n’a pas plu au Canada. Même au retour des relations diplomatiques stables, la France adoptait une politique de “non ingérence - non indifférence” vis a vis des indépendantistes du Québec.</p>
+</section>
+<section id="iv.5.-afrique-amérique-centrale-et-sud-océanie-des-zones-géographiques-délaissées" class="level2">
+<h2 class="anchored" data-anchor-id="iv.5.-afrique-amérique-centrale-et-sud-océanie-des-zones-géographiques-délaissées">IV.5. Afrique, Amérique centrale et Sud, Océanie, des zones géographiques délaissées</h2>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-13-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span style="color:red">Figure 2</span> : Carte des pays les moins visité sur la période (1958 - 1991)</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="main_files/figure-html/unnamed-chunk-14-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span style="color:red">Figure 3</span> : Carte des pays les moins visité sur la période 1991 - 2017</p>
+<p>Sur toute la période observée, il y a des zones du globe pour lequelle on observe presque aucun si ce n’est vraiment aucun déplacement diplomatique.</p>
+</section>
+<section id="lamérique-du-sud" class="level2">
+<h2 class="anchored" data-anchor-id="lamérique-du-sud">L’Amérique du Sud</h2>
+<p>En observant les cartes des pays les moins visités, on observe</p>
+</section>
+</section>
+<section id="conclusion" class="level1">
+<h1>Conclusion</h1>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

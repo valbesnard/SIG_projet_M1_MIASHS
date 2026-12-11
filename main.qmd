@@ -222,4 +222,137 @@ b) post-91
 source("./code.d/graphique_nb_visite_1er_pays_post_91.R")
 ```
 
+
+# VI - Les pays les moins visités
+
+## 1. Pré 91
+
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 10
+#| fig-height: 8
+#| fig-dpi: 450
+#| out-width: 100%
+
+source("./code.d/carte_pays_moins_visite_pré_91.R")
+```
+
+Pré 91 on observe une concentration sur l'europe
+
+
+## 2. Post 91
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 10
+#| fig-height: 8
+#| fig-dpi: 450
+#| out-width: 100%
+
+source("./code.d/carte_pays_moins_visite_post_91.R")
+```
+
+
+# VII - Répartition des visites sur les 10 pays les plus visités
+
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 10
+#| fig-height: 8
+#| fig-dpi: 450
+#| out-width: 100%
+
+source("./code.d/graphique_pays_les_plus_visite.R")
+```
+
+
+# III. Des continents privilégiés par la France
+
+## III.1. Une concentration particulière sur l'Europe
+
+Pendant toute la période observée, la France a rendu beaucoup de visites aux pays européens. La quasi totalité des ces pays ont plus de 3 visites sur les deux périodes (pré et post 91) et au minimum une visite (les pays de l'Est européen qui apparaissent en noir doivent être compté comme ayant été visité au moins 3 fois car ils faisaient partie de l'URSS à l'époque). On remarque aussi que 12 des 22 pays qui ont été choisi au moins une fois dans les 3 premières destinations par mandat sont européens. 
+
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 10
+#| fig-height: 8
+#| fig-dpi: 450
+#| out-width: 100%
+
+source("./code.d/carte_pays_prioritaire_mandats.R")
+```
+
+Sur ces pays européens, certains reçoivent particulièrement plus de visites. Dans les 10 pays les plus visités (<span style="color:red">Figure 1t</span>) on retrouve dans l'ordre : L'Allemagne, la Belgique, le Royaume-Uni, l'Italie, la Russie et le Portugal et la Suisse ex aequo. L'Allemagne a une place particulière. On observe un rythme soutenu et quasi continu de visites diplomatiques sur l'ensemble de la période avec un diminution apparaissant seulement à partir de 2008. Elle est, de très loin, le pays le plus visité avec 121 visites au total. C'est presque 2 fois plus que son dauphin, la Belgique, avec 68 visites. Cela s'explique par l'amitié franco-allemande née à la suite de la seconde guerre mondiale et renforcée à partir de 1963 par le traité de l'Elysée. 
+
+Le Royaume-Uni, l'Italie et la Belgique, pionniers de l'Union européenne, ont naturellement reçues un très grand nombre de visites au total. On observe un nombre non négligeable de visites en plus pour la Belgique dû aux institutions de l'UE qu'elle accueille : la Comission et le Conseil.
+
+Les relations avec l'Espagne commence elle plus tardivement mais vont être plus intense au début des années 90 et dans les années 2000. On observe une seule visite avant la fin du franquisme (1975) et il faut attendre quelques années avant leur adhésion à l'UE (1986) pour commencer à avoir un rythme de visite plus fréquent.
+
+Les relations avec le Protugal et l'Espagne, membres de l'UE depuis 1986, commencent elles plus tardivement (à partir de la fin des années 1970). On note une plus grande fréquence des visites sur la suite pour l'Espagen qui accumule donc un plus grand nombre de visite.
+
+Enfin la Suisse est particulière car en dehors de l'UE mais qui en reste un partenaire particulier et régulier. Elle accueille aussi des instances internationales comme le second siège de l'ONU ou l'OMS. Sa position neutre aux conflits la fait souvent accueillir médiations ou conférences de paix. 
+
+De manière générale, la répartition des visites diplomatiques (<span style="color:red">Figure 1t</span>) nous montre une intensification de la fréquence des visites dans les années 90 et jusqu'à 2007 pour les pays concernés par l'UE à l'époque (Allemagne, Belgique, Royaume-Uni, Italie et Espagne). Cela est lié aux nombreuses évolutions de l'Union Européenne à cette période, une importante quantité de traités et d'intégrations interviennent : Traité de Maastricht (1993), Traité d'Amsterdam (1997), Traité de Nice (2000), naissance de l'euro (1999) et 17 intégrations de pays entre 90 et 2007.
+
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 10
+#| fig-height: 8
+#| fig-dpi: 450
+#| out-width: 100%
+
+source("./code.d/graphique_pays_les_plus_visite.R")
+```
+
+<span style="color:red">Figure 1</span> : Répartition des visites diplomatiques dans les 10 pays les plus visités sur la période (1958 - 2017)
+
+## III.2. Un intérêt pour les Etats-Unis et le Canada
+
+La France a assez régulièrement effectué des déplacements diplomatiques aux Etats-Unis et au Canada avec un nombre un peu plus prononcé pour les Etats-Unis. 
+
+On observe sur la <span style="color:red">Figure 1t</span> qu'il y a assez peu de visite avant la fin du mandat de Giscard d'Estaing. Cela s'explique par des relations plus distantes pendant le mandat de De Gaulle et son héritage. Une volonté de rééquilibrer les relations entre la France, la Grande-Bretagne et les Etats-Unis engendre quelques distances diplomatiques. Cependant on observe ensuite un grand nombre de visites à intervalles assez régulier sur tout le reste de la période. Les Etats-Unis en deviennent le troisième pays le plus visité par la France. Cela s'explique par une alliance profonde entre les Etats-Unis et le bloc de l'Ouest dans la guerre froide puis avec l'Union Européenne en générale jusqu'en 2017. 
+
+Le Canada est aussi un grand allié de la France, membre de l'OTAN ce qui explique sa présence dans les 10 pays les plus visité. La majeure partie des déplacements s'expliquent par l'organisation des G7/G8 mais aussi des sommets sur la Francophonie au Canada. Paradoxalement, la proximité historique et linguistique avec le Québec a plutôt été une source de refroidissement diplomatique. La France a eu un placement politique ambigu avec le mouvement indépendantiste québécois. Par exemple le trou des visites entre 1967 et 1979 intervient après la visite de De Gaulle ou le président a dit "Vive le Québec libre !". Même après le réchauffement des relations diplomatiques dans les années 80, la France adopt une politique de "non ingérence - non indifférence" vis a vis des indépendantistes du Québec. 
+
+
+
+## IV.5. Afrique, Amérique centrale et Sud, Océanie, des zones géographiques délaissées
+
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 10
+#| fig-height: 8
+#| fig-dpi: 450
+#| out-width: 100%
+
+source("./code.d/carte_pays_moins_visite_pré_91.R")
+```
+<span style="color:red">Figure 2</span> : Carte des pays les moins visité sur la période (1958 - 1991)
+
+
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 10
+#| fig-height: 8
+#| fig-dpi: 450
+#| out-width: 100%
+
+source("./code.d/carte_pays_moins_visite_post_91.R")
+```
+<span style="color:red">Figure 3</span> : Carte des pays les moins visité sur la période 1991 - 2017
+
+Sur toute la période observée, il y a des zones du globe pour lequelle on observe presque aucun si ce n'est vraiment aucun déplacement diplomatique.
+
+## L'Amérique du Sud
+
+En observant les cartes des pays les moins visités, on observe 
+
+
+
 # Conclusion
