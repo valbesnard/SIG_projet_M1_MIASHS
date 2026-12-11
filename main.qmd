@@ -1,8 +1,28 @@
 ---
-title: "Analyse des relations internationales de la France à travers les déplacements à l'étranger par le président et le premier ministre"
+title: "Relations internationales de la France sous la Ve République de 1959 à 2017"
 author: "Alec De Bonet d'Oleon, Valentin BESNARD"
-format: pdf
+format:
+  pdf:
+    output-file: relations-internationales-france-1959-2017.pdf
+    documentclass: styles.d/format
+    number-sections: true
+    colorlinks: true
+    keep-tex: false
+    cite-method: biblatex
+    
+  html:
+    output-file: relations-internationales-france-1959-2017.html
+    css: styles.d/format.css
+    embed-resources: true
+    toc: true
+    toc-location: left
+    toc-depth: 4
+    toc-expand: 4
+    
 lang: fr
+biblio-title: "Références"
+number-sections: true
+
 knitr:
   opts_chunk:
     message: false
@@ -11,10 +31,9 @@ knitr:
     cache: false
     results: false
     fig-width: 10
-    out-width: "50%"
+    out-width: "100%"
     fig-align: "center"
 bibliography: references.bib
-cite-method: biblatex
 ---
 
 ```{r}
@@ -26,19 +45,15 @@ source("./code.d/import_packages.R")
 source("./code.d/préparation_données.R")
 ```
 
-# I. Introduction
+# Introduction
 
 Nous analyserons, dans ce document, quelques grands axes des relations internationales de la France à travers les déplacements à l'étranger des présidents et premiers ministres sous la Vème République de 1959 à 2017.
-
 Ce projet s'inscrit dans le cadre du module de "Spatial Statistics" réalisé en première année de Master MIASHS à l'université Lyon 2 afin de montrer notre capacité à mettre en application les enseignants du module sur les packages R "simple features" et/ou "terra".
-
 Pour la réalisation de ce travail, nous avons exploité les données recensant les déplacements des présidents et premiers ministres depuis 1945 [@dataGouvDeplacements]. Les analyses se basent sur les informations extraites du jeu de données et les connaissances des auteurs sur le sujet, accompagnées de redirection vers les pages Wikipédia adéquates.
-
 Concernant notre jeu de données, nous avions au départ 2740 lignes puisqu'il contient à la fois les déplacements en France à l'internationale. Après exclusion des déplacements au niveau nationale, nous atteignons les 1257 lignes pour les déplacements entre 1945 et 2018. Pour la période 1959 à 2017, nous avons un registre de 1092 déplacements.
-
 Dans la construction de nos analyses temporelles, nous avons fait le choix de nous concentrer sur des analyses pré-1991 et post-1991. Nous faisons le choix de définir une date pivot puisque sur la période 1959 à 2017, les cartes et rapports mondiaux ont beaucoup évolué. Nous faisons le choix de cette année pivot parce qu'elle représente la fin de la guerre froide avec la dislocation de l'URSS. Mais aussi car d'autres évènements qui nous semblaient importants se déroulent : la chute du mur de Berlin en novembre 1989 et la réunification allemande en octobre 1990; la demande d'adhésion de la Chine au General Agreement on Tariffs and Trade (GATT) dans les années 80 et 90; la dislocation de la Yougoslavie en juin 1991...
 
-# II. Quel fonction prédomine dans les déplacements à l'étranger ?
+# Quel fonction prédomine dans les déplacements à l'étranger ?
 
 ```{r}
 #| echo: false
@@ -47,10 +62,13 @@ Dans la construction de nos analyses temporelles, nous avons fait le choix de no
 #| fig-height: 8
 #| fig-dpi: 450
 #| out-width: 75%
+#| fig-cap: "Répartition des déplacements internationaux entre les présidents et les Premiers ministres."
+#| label: fig-repartition-deplacement-etranger
 
 source("./code.d/graphique_repart_dep_inter_minist_pres.R")
 ```
-On constate qu'en nombre de déplacements à l'étranger, le président de la République représente davantage la France à l'internationale. Ce constat ne surprend pas tant que ça puisque la gestion des affaires étrangères est souvent déléguée au président de la République ; pour autant, presque 38% des déplacements à l'internationale sont réalisés par le Premier ministre.
+
+On constate qu'en nombre de déplacements à l'étranger [@fig-repartition-deplacement-etranger], le président de la République représente davantage la France à l'internationale. Ce constat ne surprend pas tant que ça puisque la gestion des affaires étrangères est souvent déléguée au président de la République ; pour autant, presque 38% des déplacements à l'internationale sont réalisés par le Premier ministre.
 
 ```{r}
 #| echo: false
@@ -64,12 +82,11 @@ source("./code.d/graphique_top_pm.R")
 ```
 
 Parmi les 5 pays les plus visités par le Premier ministre, on constate une large prédominance des pays européens (soit 30,4% au global) et plus spécifiquement quatre membres de la Communauté européenne du charbon et de l'acier (future Union Européenne) [@wikipediaCECA], dont trois des membres fondateurs. Par ailleurs, la Belgique héberge une partie des institutions européennes et depuis tes traités de l’Élysée et d’Aix-la-Chapelle 1963, un fort lien diplomatique s'est tissé via des partenariats entre l'Allemagne et la France [@diploCooperationFrancoAllemande].
-
 En conclusion de cette première partie, nous pourrons retenir que le Président de la République réalise la grande majorité des déplacements à l'étranger. Pour autant, le Premier ministre a un poids dans ces relations internationale quand elle concerne plus particulièrement l'Europe.
 
-# III. Des continents privilégiés par la France
+# Des continents privilégiés par la France
 
-## III.A. Une concentration particulière sur l'Europe
+## Une concentration particulière sur l'Europe
 
 Pendant toute la période observée, la France a rendu beaucoup de visites aux pays européens. La quasi totalité des ces pays ont plus de 3 visites sur les deux périodes (pré et post 91) et au minimum une visite (les pays de l'Est européen qui apparaissent en noir doivent être compté comme ayant été visité au moins 3 fois car ils faisaient partie de l'URSS à l'époque). On remarque aussi que 12 des 22 pays qui ont été choisi au moins une fois dans les 3 premières destinations par mandat sont européens. 
 
@@ -109,7 +126,7 @@ source("./code.d/graphique_pays_les_plus_visite.R")
 
 <span style="color:red">Figure 1</span> : Répartition des visites diplomatiques dans les 10 pays les plus visités sur la période (1958 - 2017)
 
-## III.B. Un intérêt pour les Etats-Unis et le Canada
+## Un intérêt pour les Etats-Unis et le Canada
 
 La France a assez régulièrement effectué des déplacements diplomatiques aux Etats-Unis et au Canada avec un nombre un peu plus prononcé pour les Etats-Unis. 
 
@@ -117,9 +134,25 @@ On observe sur la <span style="color:red">Figure 1t</span> qu'il y a assez peu d
 
 Le Canada est aussi un grand allié de la France, membre de l'OTAN ce qui explique sa présence dans les 10 pays les plus visité. La majeure partie des déplacements s'expliquent par l'organisation des G7/G8 mais aussi des sommets sur la Francophonie au Canada. Paradoxalement, la proximité historique et linguistique avec le Québec a plutôt été une source de refroidissement diplomatique. La France a eu un placement politique ambigu avec le mouvement indépendantiste québécois. Par exemple le trou des visites entre 1967 et 1979 intervient après la visite de De Gaulle ou le président a dit "Vive le Québec libre !". Même après le réchauffement des relations diplomatiques dans les années 80, la France adopt une politique de "non ingérence - non indifférence" vis a vis des indépendantistes du Québec. 
 
-# IV. contrario, des continents bien moins visités
+# A Contrario, des continents bien moins visités
 
-## IV.A. Un intérêt progressif pour l'Asie de l'Est
+## Un intérêt progressif pour l'Asie de l'Est
+
+```{r}
+#| echo: false
+#| output: true
+#| fig-width: 14
+#| fig-height: 8
+#| fig-dpi: 450
+#| fig-env: figure* # Permet d'avoir un figure qui prend 2 colonne
+#| fig-pos: "t" # Position de la figure
+#| out-width: "100%"
+#| fig-align: center
+#| label: fig-carte-asie
+#| fig-cap: "Nombre de visites en Asie selon la période."
+
+source("./code.d/carte_visite_asie.R")
+```
 
 Sous la Ve République, l'intérêt de la France est différent :
 - Grossi différence entre un échelle sur 34 ans et 27 ans
@@ -132,20 +165,7 @@ https://fr.wikipedia.org/wiki/BRICS%2B
 - (pré-1991) Pour le Japon, un acteur économique majeur dans la région (avant l'explosion de la bulle spéculative de 29 décembre 1989)
 https://fr.wikipedia.org/wiki/%C3%88re_Heisei#%C3%89conomie
 
-
-
-```{r}
-#| echo: false
-#| output: true
-#| fig-width: 10
-#| fig-height: 8
-#| fig-dpi: 450
-#| out-width: 75%
-
-source("./code.d/carte_visite_asie.R")
-```
-
-## IV.B. Afrique, Amérique centrale et Sud, Océanie, des zones géographiques délaissées
+## Afrique, Amérique centrale et Sud, Océanie, des zones géographiques délaissées
 
 ```{r}
 #| echo: false
@@ -176,8 +196,6 @@ Sur toute la période observée, il y a des zones du globe pour lequelle on obse
 
 
 En observant les cartes des pays les moins visités, on observe 
-
-\printbibliography
 
 
 Sur la période étudier, 12% des déplacements des premiers ministre à l'étranger se sont effectué en Allemagne. 7% en Belgique, 5,5% au RU, 5,3% en Italie, 4,8% au Canada, 4,8% en Espagne, 3,6% en Suisse, 3,3% en Russie (dont URSS), 2,8% aux USA, 2,6% au Portugal, 2,4% en Chine, 2,4% au Maroc
@@ -236,46 +254,4 @@ Cette prévalence de l'Allemagne dans les déplacement à l'étranger n'était p
 #| out-width: 100%
 
 source("./code.d/graphique_visite_par_annee_1988_to_2002.R")
-```
-
-# V.Nombre de fois qu'un pays a été visité en premier par année (graphique)
-
-a) pré-91
-
-```{r}
-#| echo: false
-#| output: true
-#| fig-width: 10
-#| fig-height: 8
-#| fig-dpi: 450
-#| out-width: 100%
-
-source("./code.d/graphique_nb_visite_1er_pays_pré_91.R")
-```
-
-b) post-91
-
-```{r}
-#| echo: false
-#| output: true
-#| fig-width: 10
-#| fig-height: 8
-#| fig-dpi: 450
-#| out-width: 100%
-
-source("./code.d/graphique_nb_visite_1er_pays_post_91.R")
-```
-
-
-# VII - Répartition des visites sur les 10 pays les plus visités
-
-```{r}
-#| echo: false
-#| output: true
-#| fig-width: 10
-#| fig-height: 8
-#| fig-dpi: 450
-#| out-width: 100%
-
-source("./code.d/graphique_pays_les_plus_visite.R")
 ```

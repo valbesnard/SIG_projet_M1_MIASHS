@@ -1,0 +1,152 @@
+
+/* --------------------------------------------------
+   Mise en page générale
+-------------------------------------------------- */
+
+body {
+  color: #000000;
+  font-family: "Noto Sans", sans-serif;
+  font-size: 10pt;
+}
+
+/* Largeur du document */
+#quarto-content {
+  max-width: none;
+  padding: 1.5rem;
+}
+
+/* Contenu sur une seule colonne */
+#quarto-document-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* --------------------------------------------------
+   Titre du document
+-------------------------------------------------- */
+
+#title-block-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+#title-block-header .title {
+  color: #C75200;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+/* --------------------------------------------------
+   Sommaire latéral
+-------------------------------------------------- */
+
+/* Titre du sommaire */
+#TOC .toc-title,
+#TOC > h2 {
+  color: #C75200;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* Liens du sommaire */
+#TOC a {
+  color: #333333;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+/* Survol des liens */
+#TOC a:hover {
+  color: #C75200;
+}
+
+/* Élément actif */
+#TOC a.active {
+  color: #C75200;
+  font-weight: bold;
+  border-left: 2px solid #C75200;
+}
+
+/* Espacement des éléments */
+#TOC ul {
+  padding-left: 1rem;
+}
+
+/* --------------------------------------------------
+   Titres et numérotation
+-------------------------------------------------- */
+
+h1, h2, h3, h4, h5, h6 {
+  color: #C75200;
+  font-weight: bold;
+  break-after: avoid;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+}
+
+h4 {
+  font-size: 1rem;
+}
+
+h5 {
+  font-size: 0.95rem;
+}
+
+h6 {
+  font-size: 0.9rem;
+}
+
+/* --------------------------------------------------
+   Figures et tableaux
+-------------------------------------------------- */
+
+figure,
+table,
+pre,
+.cell-output {
+  break-inside: avoid;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+table {
+  width: 100%;
+}
+
+/* --------------------------------------------------
+   Références bibliographiques
+-------------------------------------------------- */
+
+#refs {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+#refs div {
+  margin-bottom: 0.8rem;
+}
+
+/* --------------------------------------------------
+   Liens
+-------------------------------------------------- */
+
+a {
+  color: #C75200;
+}
+
+a:hover {
+  color: #963E00;
+}

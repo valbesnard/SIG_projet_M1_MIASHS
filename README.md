@@ -21,7 +21,20 @@ Liste complète des miroirs :
 
 ### Packages R
 
-> (A compléter plus tard)
+Pour l'installation de l'ensemble des librairies utilisés, la commande a saisir dans la console de RStudio est la suivante :
+
+```r
+install.packages(c(
+  "sf",
+  "tidyverse",
+  "terra",
+  "spData",
+  "dplyr",
+  "ggplot2",
+  "ggrepel",
+  "countrycode"
+))
+```
 
 ## Récupération du projet
 
@@ -31,6 +44,8 @@ Dans un terminal, se positionner dans le dossier où le projet doit être placer
 git clone https://github.com/valbesnard/SIG_projet_M1_MIASHS.git
 ```
 
-## Exécution du projet
+## Rendu du projet
 
-> (A définir)
+Les rendus généré sont retrouvable dans le dossier `rendu.d`.
+
+Pour regénérer les rendus, dans RStudio, ouvrir le fichier `main.qmd` > `Render`.
