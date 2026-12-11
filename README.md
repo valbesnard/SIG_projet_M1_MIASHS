@@ -1,10 +1,10 @@
-# Spatial Statistics - Relations internationales de la France de 1959 à 2017
+# Spatial Statistics – Relations internationales de la France de 1959 à 2017
 
 ## Présentation
 
-Ce projet de M1 MIASHS en Spatial Statistics propose une analyse des données des déplacements des présidents et premier ministre français sur la période de 1959 à 2017 pour observer les relations internationales de la France.
+Ce projet de M1 MIASHS, réalisé dans le cadre du cours de *Spatial Statistics*, propose une analyse des données relatives aux déplacements des présidents de la République et des Premiers ministres français sur la période 1959-2017, afin d'étudier les relations internationales de la France.
 
-Pour la réalisation de ce projet, le jeu de donnée suivant a été utilisé : [Déplacements des présidents de la République et des premiers ministres depuis 1945](https://www.data.gouv.fr/datasets/deplacements-des-presidents-de-la-republique-et-des-premiers-ministres-depuis-1945)
+Pour la réalisation de ce projet, le jeu de données suivant a été utilisé : [Déplacements des présidents de la République et des premiers ministres depuis 1945](https://www.data.gouv.fr/datasets/deplacements-des-presidents-de-la-republique-et-des-premiers-ministres-depuis-1945).
 
 Le projet a été réalisé par Valentin BESNARD et Alec DE BONET D’OLEON.
 
@@ -12,24 +12,24 @@ Le projet a été réalisé par Valentin BESNARD et Alec DE BONET D’OLEON.
 
 ### Git
 
-- [Installation pour windows](https://git-scm.com/install/windows)
+- [Installation pour Windows](https://git-scm.com/install/windows)
 - [Installation pour Linux](https://git-scm.com/install/linux)
 
 ### R
 
-Miroirs officiels d'installation de R en France :
+Miroirs officiels de téléchargement de R en France :
 
-- https://pbil.univ-lyon1.fr/CRAN/
-- https://mirror.ibcp.fr/pub/CRAN/
-- https://cran.asnr.fr/
+- [https://pbil.univ-lyon1.fr/CRAN/](https://pbil.univ-lyon1.fr/CRAN/)
+- [https://mirror.ibcp.fr/pub/CRAN/](https://mirror.ibcp.fr/pub/CRAN/)
+- [https://cran.asnr.fr/](https://cran.asnr.fr/)
 
 Liste complète des miroirs :
 
-- https://cran.r-project.org/mirrors.html 
+- [https://cran.r-project.org/mirrors.html](https://cran.r-project.org/mirrors.html)
 
 ### Packages R
 
-Pour l'installation de l'ensemble des librairies utilisés, la commande a saisir dans la console de RStudio est la suivante :
+Pour installer l'ensemble des packages nécessaires, exécuter la commande suivante dans la console de RStudio :
 
 ```r
 install.packages(c(
@@ -46,14 +46,14 @@ install.packages(c(
 
 ## Récupération du projet
 
-Dans un terminal, se positionner dans le dossier où le projet doit être placer.
+Dans un terminal, se placer dans le dossier dans lequel le projet doit être téléchargé, puis exécuter la commande suivante :
 
 ```sh
-git clone https://github.com/valbesnard/SIG_projet_M1_MIASHS.git
+git clone https://github.com/valbesnard/Spatial_Statistics-M1_MIASHS_2026_2027-Relations_internationales_de_la_France_de_1959_2017.git
 ```
 
 ## Rendu du projet
 
-Les rendus généré sont retrouvable dans le dossier `rendu.d`.
+Les rendus générés sont disponibles dans le dossier `rendu.d`.
 
-Pour regénérer les rendus, dans RStudio, ouvrir le fichier `main.qmd` > `Render`.
+Pour générer les rendus, ouvrir le fichier `main.qmd` dans RStudio, puis cliquer sur **Render**.

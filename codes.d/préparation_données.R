@@ -1,5 +1,5 @@
 deplacements <- 
-  st_read("./data.d/COPY_deplacements-presidents-republique-et-premiers-ministres-depuis-1945.geojson") %>%
+  st_read("./datas.d/COPY_deplacements-presidents-republique-et-premiers-ministres-depuis-1945.geojson") %>%
   as_tibble()
 
 deplacements[["date_de_debut"]] <- as.Date(deplacements$date_de_debut)

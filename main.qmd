@@ -41,8 +41,8 @@ bibliography: references.bib
 #| echo: false
 #| show: false
 
-source("./code.d/import_packages.R")
-source("./code.d/préparation_données.R")
+source("./codes.d/import_packages.R")
+source("./codes.d/préparation_données.R")
 ```
 
 # Introduction
@@ -65,7 +65,7 @@ Dans la construction de nos analyses temporelles, nous avons fait le choix de no
 #| fig-cap: "Répartition des déplacements internationaux entre les présidents et les Premiers ministres."
 #| label: fig-repartition-deplacement-etranger
 
-source("./code.d/graphique_repart_dep_inter_minist_pres.R")
+source("./codes.d/graphique_repart_dep_inter_minist_pres.R")
 ```
 
 On constate qu'en nombre de déplacements à l'étranger [@fig-repartition-deplacement-etranger], le président de la République représente davantage la France à l'internationale. Ce constat ne surprend pas tant que ça puisque la gestion des affaires étrangères est souvent déléguée au président de la République ; pour autant, presque 38% des déplacements à l'internationale sont réalisés par le Premier ministre.
@@ -78,7 +78,7 @@ On constate qu'en nombre de déplacements à l'étranger [@fig-repartition-depla
 #| fig-dpi: 450
 #| out-width: 75%
 
-source("./code.d/graphique_top_pm.R")
+source("./codes.d/graphique_top_pm.R")
 ```
 
 Parmi les 5 pays les plus visités par le Premier ministre, on constate une large prédominance des pays européens (soit 30,4% au global) et plus spécifiquement quatre membres de la Communauté européenne du charbon et de l'acier (future Union Européenne) [@wikipediaCECA], dont trois des membres fondateurs. Par ailleurs, la Belgique héberge une partie des institutions européennes et depuis tes traités de l’Élysée et d’Aix-la-Chapelle 1963, un fort lien diplomatique s'est tissé via des partenariats entre l'Allemagne et la France [@diploCooperationFrancoAllemande].
@@ -98,7 +98,7 @@ Pendant toute la période observée, la France a rendu beaucoup de visites aux p
 #| fig-dpi: 450
 #| out-width: 100%
 
-source("./code.d/carte_pays_prioritaire_mandats.R")
+source("./codes.d/carte_pays_prioritaire_mandats.R")
 ```
 
 Sur ces pays européens, certains reçoivent particulièrement plus de visites. Dans les 10 pays les plus visités (<span style="color:red">Figure 1t</span>) on retrouve dans l'ordre : L'Allemagne, la Belgique, le Royaume-Uni, l'Italie, la Russie et le Portugal et la Suisse ex aequo. L'Allemagne a une place particulière. On observe un rythme soutenu et quasi continu de visites diplomatiques sur l'ensemble de la période avec un diminution apparaissant seulement à partir de 2008. Elle est, de très loin, le pays le plus visité avec 121 visites au total. C'est presque 2 fois plus que son dauphin, la Belgique, avec 68 visites. Cela s'explique par l'amitié franco-allemande née à la suite de la seconde guerre mondiale et renforcée à partir de 1963 par le traité de l'Elysée. 
@@ -121,7 +121,7 @@ De manière générale, la répartition des visites diplomatiques (<span style="
 #| fig-dpi: 450
 #| out-width: 100%
 
-source("./code.d/graphique_pays_les_plus_visite.R")
+source("./codes.d/graphique_pays_les_plus_visite.R")
 ```
 
 <span style="color:red">Figure 1</span> : Répartition des visites diplomatiques dans les 10 pays les plus visités sur la période (1958 - 2017)
@@ -151,7 +151,7 @@ Le Canada est aussi un grand allié de la France, membre de l'OTAN ce qui expliq
 #| label: fig-carte-asie
 #| fig-cap: "Nombre de visites en Asie selon la période."
 
-source("./code.d/carte_visite_asie.R")
+source("./codes.d/carte_visite_asie.R")
 ```
 
 Sous la Ve République, l'intérêt de la France est différent :
@@ -175,7 +175,7 @@ https://fr.wikipedia.org/wiki/%C3%88re_Heisei#%C3%89conomie
 #| fig-dpi: 450
 #| out-width: 100%
 
-source("./code.d/carte_pays_moins_visite_pré_91.R")
+source("./codes.d/carte_pays_moins_visite_pré_91.R")
 ```
 <span style="color:red">Figure 2</span> : Carte des pays les moins visité sur la période (1958 - 1991)
 
@@ -188,7 +188,7 @@ source("./code.d/carte_pays_moins_visite_pré_91.R")
 #| fig-dpi: 450
 #| out-width: 100%
 
-source("./code.d/carte_pays_moins_visite_post_91.R")
+source("./codes.d/carte_pays_moins_visite_post_91.R")
 ```
 <span style="color:red">Figure 3</span> : Carte des pays les moins visité sur la période 1991 - 2017
 
@@ -213,7 +213,7 @@ Sur notre jeu de données, on constate que le Premier ministre monopolise les d�
 #| fig-dpi: 450
 #| out-width: 100%
 
-source("./code.d/graphique_visite_par_annee.R")
+source("./codes.d/graphique_visite_par_annee.R")
 ```
 
 
@@ -227,7 +227,7 @@ source("./code.d/graphique_visite_par_annee.R")
 #| fig-dpi: 450
 #| out-width: 100%
 
-source("./code.d/graphique_nombre_pays_mandats.R")
+source("./codes.d/graphique_nombre_pays_mandats.R")
 ```
 La répartition des déplacements entre le seconde mandat de François Mitterrand et le premier mandat de Jacques Chirac. On observe peut de déplacement aux débuts et fin de mandat, rien de surprenent sur ce point.
 
@@ -253,5 +253,5 @@ Cette prévalence de l'Allemagne dans les déplacement à l'étranger n'était p
 #| fig-dpi: 450
 #| out-width: 100%
 
-source("./code.d/graphique_visite_par_annee_1988_to_2002.R")
+source("./codes.d/graphique_visite_par_annee_1988_to_2002.R")
 ```
