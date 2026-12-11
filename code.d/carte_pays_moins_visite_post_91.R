@@ -8,7 +8,7 @@ nb_visite_par_pays_post_91 <- deplacements_sf %>%
   arrange(nombre_de_visite)
 
 # Carte des pays visité une fois
-ggplot() +
+print(ggplot() +
   geom_sf(
     data = monde,
     aes(fill = "0"),
@@ -51,4 +51,4 @@ ggplot() +
       size = 16,
       face = "bold",
       hjust = 0.5
-    ))
+    )))
